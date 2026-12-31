@@ -1,5 +1,5 @@
 
-# Lab 09 – VLAN Trunking Configuration
+# Lab 08– VLAN Trunking Configuration
 
 ## Overview
 In this lab, I learned how to configure VLAN Trunking on Cisco switches using Cisco Packet Tracer. Trunk links allow multiple VLANs to communicate across switches through a single physical connection.
